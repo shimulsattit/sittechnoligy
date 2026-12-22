@@ -1,0 +1,257 @@
+{
+  "_CourseBanner-8wa7g_lB.css": {
+    "file": "assets/CourseBanner-8wa7g_lB.css",
+    "src": "_CourseBanner-8wa7g_lB.css"
+  },
+  "_CourseBanner-BBdnkUbZ.js": {
+    "file": "assets/CourseBanner-BBdnkUbZ.js",
+    "name": "CourseBanner",
+    "imports": [
+      "resources/js/app.js",
+      "__plugin-vue_export-helper-BDNMzG2s.js"
+    ],
+    "css": [
+      "assets/CourseBanner-8wa7g_lB.css"
+    ]
+  },
+  "__plugin-vue_export-helper-BDNMzG2s.js": {
+    "file": "assets/_plugin-vue_export-helper-BDNMzG2s.js",
+    "name": "_plugin-vue_export-helper"
+  },
+  "resources/css/app.css": {
+    "file": "assets/app-BgVO9pWY.css",
+    "name": "app",
+    "names": [
+      "app.css"
+    ],
+    "src": "resources/css/app.css",
+    "isEntry": true
+  },
+  "resources/js/app.js": {
+    "file": "assets/app-BOvyaAOe.js",
+    "name": "app",
+    "src": "resources/js/app.js",
+    "isEntry": true,
+    "dynamicImports": [
+      "resources/js/views/Home.vue",
+      "resources/js/views/About.vue",
+      "resources/js/views/Courses.vue",
+      "resources/js/views/CourseDetail.vue",
+      "resources/js/views/RegionalCenter.vue",
+      "resources/js/views/Result.vue",
+      "resources/js/views/Admission.vue",
+      "resources/js/views/Notices.vue",
+      "resources/js/views/NoticeDetail.vue",
+      "resources/js/views/Contact.vue",
+      "resources/js/views/admin/Login.vue",
+      "resources/js/views/admin/AdminLayout.vue",
+      "resources/js/views/admin/Dashboard.vue",
+      "resources/js/views/admin/Settings.vue",
+      "resources/js/views/admin/Courses.vue",
+      "resources/js/views/admin/RegionalCenters.vue",
+      "resources/js/views/admin/Notices.vue",
+      "resources/js/views/admin/Results.vue",
+      "resources/js/views/admin/Admissions.vue",
+      "resources/js/views/NotFound.vue"
+    ]
+  },
+  "resources/js/views/About.vue": {
+    "file": "assets/About-DU4o1PC4.js",
+    "name": "About",
+    "src": "resources/js/views/About.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.js"
+    ]
+  },
+  "resources/js/views/Admission.vue": {
+    "file": "assets/Admission-1lxfhNv4.js",
+    "name": "Admission",
+    "src": "resources/js/views/Admission.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.js"
+    ]
+  },
+  "resources/js/views/Contact.vue": {
+    "file": "assets/Contact-CvMrIX-Z.js",
+    "name": "Contact",
+    "src": "resources/js/views/Contact.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.js"
+    ]
+  },
+  "resources/js/views/CourseDetail.vue": {
+    "file": "assets/CourseDetail-BFZYvwzi.js",
+    "name": "CourseDetail",
+    "src": "resources/js/views/CourseDetail.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.js",
+      "_CourseBanner-BBdnkUbZ.js",
+      "__plugin-vue_export-helper-BDNMzG2s.js"
+    ],
+    "css": [
+      "assets/CourseDetail-Bq13aXn2.css"
+    ]
+  },
+  "resources/js/views/Courses.vue": {
+    "file": "assets/Courses-DLHryXlm.js",
+    "name": "Courses",
+    "src": "resources/js/views/Courses.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.js",
+      "__plugin-vue_export-helper-BDNMzG2s.js"
+    ],
+    "css": [
+      "assets/Courses-D9CWtkmK.css"
+    ]
+  },
+  "resources/js/views/Home.vue": {
+    "file": "assets/Home-DZ-jjRNb.js",
+    "name": "Home",
+    "src": "resources/js/views/Home.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.js",
+      "__plugin-vue_export-helper-BDNMzG2s.js",
+      "_CourseBanner-BBdnkUbZ.js"
+    ],
+    "css": [
+      "assets/Home-B19NLr1O.css"
+    ]
+  },
+  "resources/js/views/NotFound.vue": {
+    "file": "assets/NotFound-DRJZ0t7V.js",
+    "name": "NotFound",
+    "src": "resources/js/views/NotFound.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.js",
+      "__plugin-vue_export-helper-BDNMzG2s.js"
+    ]
+  },
+  "resources/js/views/NoticeDetail.vue": {
+    "file": "assets/NoticeDetail-DdGkyPxo.js",
+    "name": "NoticeDetail",
+    "src": "resources/js/views/NoticeDetail.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.js"
+    ]
+  },
+  "resources/js/views/Notices.vue": {
+    "file": "assets/Notices-D2m93yDg.js",
+    "name": "Notices",
+    "src": "resources/js/views/Notices.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.js"
+    ]
+  },
+  "resources/js/views/RegionalCenter.vue": {
+    "file": "assets/RegionalCenter-Dq0qgQy6.js",
+    "name": "RegionalCenter",
+    "src": "resources/js/views/RegionalCenter.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.js",
+      "__plugin-vue_export-helper-BDNMzG2s.js"
+    ],
+    "css": [
+      "assets/RegionalCenter-DYvwhciV.css"
+    ]
+  },
+  "resources/js/views/Result.vue": {
+    "file": "assets/Result-D0lYfUKR.js",
+    "name": "Result",
+    "src": "resources/js/views/Result.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.js"
+    ]
+  },
+  "resources/js/views/admin/AdminLayout.vue": {
+    "file": "assets/AdminLayout-Bn1ZuyG8.js",
+    "name": "AdminLayout",
+    "src": "resources/js/views/admin/AdminLayout.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.js"
+    ]
+  },
+  "resources/js/views/admin/Admissions.vue": {
+    "file": "assets/Admissions-eZbK2rbA.js",
+    "name": "Admissions",
+    "src": "resources/js/views/admin/Admissions.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.js"
+    ]
+  },
+  "resources/js/views/admin/Courses.vue": {
+    "file": "assets/Courses-owPdxYzT.js",
+    "name": "Courses",
+    "src": "resources/js/views/admin/Courses.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.js"
+    ]
+  },
+  "resources/js/views/admin/Dashboard.vue": {
+    "file": "assets/Dashboard-CPyfs4SS.js",
+    "name": "Dashboard",
+    "src": "resources/js/views/admin/Dashboard.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.js"
+    ]
+  },
+  "resources/js/views/admin/Login.vue": {
+    "file": "assets/Login-ChYgnUkW.js",
+    "name": "Login",
+    "src": "resources/js/views/admin/Login.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.js"
+    ]
+  },
+  "resources/js/views/admin/Notices.vue": {
+    "file": "assets/Notices-DqowW1iv.js",
+    "name": "Notices",
+    "src": "resources/js/views/admin/Notices.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.js"
+    ]
+  },
+  "resources/js/views/admin/RegionalCenters.vue": {
+    "file": "assets/RegionalCenters-D0Vjxm4L.js",
+    "name": "RegionalCenters",
+    "src": "resources/js/views/admin/RegionalCenters.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.js"
+    ]
+  },
+  "resources/js/views/admin/Results.vue": {
+    "file": "assets/Results-Czk2GxOD.js",
+    "name": "Results",
+    "src": "resources/js/views/admin/Results.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.js"
+    ]
+  },
+  "resources/js/views/admin/Settings.vue": {
+    "file": "assets/Settings-DynKGla_.js",
+    "name": "Settings",
+    "src": "resources/js/views/admin/Settings.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.js"
+    ]
+  }
+}
