@@ -41,6 +41,32 @@ const router = createRouter({
     scrollBehavior: () => ({ top: 0 }),
 });
 
+// After a new deploy, a tab that was opened earlier still references the
+// old hashed page chunks, which no longer exist on the server. Clicking a
+// link then fails silently (dynamic import 404). Recover by doing a full
+// page load of the target URL, which fetches the fresh bundle. A session
+// guard prevents reload loops if the chunk is genuinely missing.
+const CHUNK_ERROR = /dynamically imported module|importing a module script failed|loading chunk|failed to fetch/i;
+
+export function recoverFromStaleChunk(targetPath) {
+    try {
+        const key = 'sit_chunk_recovery';
+        const last = JSON.parse(sessionStorage.getItem(key) || 'null');
+        if (last && last.path === targetPath && Date.now() - last.at < 15000) {
+            return false;
+        }
+        sessionStorage.setItem(key, JSON.stringify({ path: targetPath, at: Date.now() }));
+    } catch (e) { /* session storage unavailable: still try the reload */ }
+    window.location.assign(targetPath);
+    return true;
+}
+
+router.onError((error, to) => {
+    if (CHUNK_ERROR.test(error?.message || '')) {
+        recoverFromStaleChunk(to?.fullPath || window.location.pathname);
+    }
+});
+
 router.beforeEach((to) => {
     if (to.meta.requiresAuth && !isAdminLoggedIn()) {
         return { name: 'admin-login' };

@@ -3,8 +3,8 @@
     "file": "assets/CourseBanner-8wa7g_lB.css",
     "src": "_CourseBanner-8wa7g_lB.css"
   },
-  "_CourseBanner-BBdnkUbZ.js": {
-    "file": "assets/CourseBanner-BBdnkUbZ.js",
+  "_CourseBanner-B1PHBl9J.js": {
+    "file": "assets/CourseBanner-B1PHBl9J.js",
     "name": "CourseBanner",
     "imports": [
       "resources/js/app.js",
@@ -28,7 +28,7 @@
     "isEntry": true
   },
   "resources/js/app.js": {
-    "file": "assets/app-BOvyaAOe.js",
+    "file": "assets/app-CjJaAc_v.js",
     "name": "app",
     "src": "resources/js/app.js",
     "isEntry": true,
@@ -56,7 +56,7 @@
     ]
   },
   "resources/js/views/About.vue": {
-    "file": "assets/About-DU4o1PC4.js",
+    "file": "assets/About-B8NDzExP.js",
     "name": "About",
     "src": "resources/js/views/About.vue",
     "isDynamicEntry": true,
@@ -65,7 +65,7 @@
     ]
   },
   "resources/js/views/Admission.vue": {
-    "file": "assets/Admission-1lxfhNv4.js",
+    "file": "assets/Admission-CV8TEU36.js",
     "name": "Admission",
     "src": "resources/js/views/Admission.vue",
     "isDynamicEntry": true,
@@ -74,7 +74,7 @@
     ]
   },
   "resources/js/views/Contact.vue": {
-    "file": "assets/Contact-CvMrIX-Z.js",
+    "file": "assets/Contact-CkjA7boJ.js",
     "name": "Contact",
     "src": "resources/js/views/Contact.vue",
     "isDynamicEntry": true,
@@ -83,21 +83,21 @@
     ]
   },
   "resources/js/views/CourseDetail.vue": {
-    "file": "assets/CourseDetail-BFZYvwzi.js",
+    "file": "assets/CourseDetail-gUthoury.js",
     "name": "CourseDetail",
     "src": "resources/js/views/CourseDetail.vue",
     "isDynamicEntry": true,
     "imports": [
       "resources/js/app.js",
-      "_CourseBanner-BBdnkUbZ.js",
+      "_CourseBanner-B1PHBl9J.js",
       "__plugin-vue_export-helper-BDNMzG2s.js"
     ],
     "css": [
-      "assets/CourseDetail-Bq13aXn2.css"
+      "assets/CourseDetail-DnmbKMpP.css"
     ]
   },
   "resources/js/views/Courses.vue": {
-    "file": "assets/Courses-DLHryXlm.js",
+    "file": "assets/Courses-BExHvNJw.js",
     "name": "Courses",
     "src": "resources/js/views/Courses.vue",
     "isDynamicEntry": true,
@@ -110,21 +110,21 @@
     ]
   },
   "resources/js/views/Home.vue": {
-    "file": "assets/Home-DZ-jjRNb.js",
+    "file": "assets/Home-TNH1hp6R.js",
     "name": "Home",
     "src": "resources/js/views/Home.vue",
     "isDynamicEntry": true,
     "imports": [
       "resources/js/app.js",
       "__plugin-vue_export-helper-BDNMzG2s.js",
-      "_CourseBanner-BBdnkUbZ.js"
+      "_CourseBanner-B1PHBl9J.js"
     ],
     "css": [
       "assets/Home-B19NLr1O.css"
     ]
   },
   "resources/js/views/NotFound.vue": {
-    "file": "assets/NotFound-DRJZ0t7V.js",
+    "file": "assets/NotFound-Cz_MZ3Fd.js",
     "name": "NotFound",
     "src": "resources/js/views/NotFound.vue",
     "isDynamicEntry": true,
@@ -134,7 +134,7 @@
     ]
   },
   "resources/js/views/NoticeDetail.vue": {
-    "file": "assets/NoticeDetail-DdGkyPxo.js",
+    "file": "assets/NoticeDetail-BAx0d5WM.js",
     "name": "NoticeDetail",
     "src": "resources/js/views/NoticeDetail.vue",
     "isDynamicEntry": true,
@@ -143,7 +143,7 @@
     ]
   },
   "resources/js/views/Notices.vue": {
-    "file": "assets/Notices-D2m93yDg.js",
+    "file": "assets/Notices-BfYmrqez.js",
     "name": "Notices",
     "src": "resources/js/views/Notices.vue",
     "isDynamicEntry": true,
@@ -152,7 +152,7 @@
     ]
   },
   "resources/js/views/RegionalCenter.vue": {
-    "file": "assets/RegionalCenter-Dq0qgQy6.js",
+    "file": "assets/RegionalCenter-CO6XR8E1.js",
     "name": "RegionalCenter",
     "src": "resources/js/views/RegionalCenter.vue",
     "isDynamicEntry": true,
@@ -165,7 +165,7 @@
     ]
   },
   "resources/js/views/Result.vue": {
-    "file": "assets/Result-D0lYfUKR.js",
+    "file": "assets/Result-BLUXYVK4.js",
     "name": "Result",
     "src": "resources/js/views/Result.vue",
     "isDynamicEntry": true,
@@ -174,7 +174,7 @@
     ]
   },
   "resources/js/views/admin/AdminLayout.vue": {
-    "file": "assets/AdminLayout-Bn1ZuyG8.js",
+    "file": "assets/AdminLayout-OzIK03_h.js",
     "name": "AdminLayout",
     "src": "resources/js/views/admin/AdminLayout.vue",
     "isDynamicEntry": true,
@@ -183,7 +183,7 @@
     ]
   },
   "resources/js/views/admin/Admissions.vue": {
-    "file": "assets/Admissions-eZbK2rbA.js",
+    "file": "assets/Admissions-CZfbvvpu.js",
     "name": "Admissions",
     "src": "resources/js/views/admin/Admissions.vue",
     "isDynamicEntry": true,
@@ -192,7 +192,7 @@
     ]
   },
   "resources/js/views/admin/Courses.vue": {
-    "file": "assets/Courses-owPdxYzT.js",
+    "file": "assets/Courses-D1pwU37t.js",
     "name": "Courses",
     "src": "resources/js/views/admin/Courses.vue",
     "isDynamicEntry": true,
@@ -201,7 +201,7 @@
     ]
   },
   "resources/js/views/admin/Dashboard.vue": {
-    "file": "assets/Dashboard-CPyfs4SS.js",
+    "file": "assets/Dashboard-D-7y3DDb.js",
     "name": "Dashboard",
     "src": "resources/js/views/admin/Dashboard.vue",
     "isDynamicEntry": true,
@@ -210,7 +210,7 @@
     ]
   },
   "resources/js/views/admin/Login.vue": {
-    "file": "assets/Login-ChYgnUkW.js",
+    "file": "assets/Login-Bl1Vhinb.js",
     "name": "Login",
     "src": "resources/js/views/admin/Login.vue",
     "isDynamicEntry": true,
@@ -219,7 +219,7 @@
     ]
   },
   "resources/js/views/admin/Notices.vue": {
-    "file": "assets/Notices-DqowW1iv.js",
+    "file": "assets/Notices-DwrDwQ3p.js",
     "name": "Notices",
     "src": "resources/js/views/admin/Notices.vue",
     "isDynamicEntry": true,
@@ -228,7 +228,7 @@
     ]
   },
   "resources/js/views/admin/RegionalCenters.vue": {
-    "file": "assets/RegionalCenters-D0Vjxm4L.js",
+    "file": "assets/RegionalCenters-Dw1oDOuQ.js",
     "name": "RegionalCenters",
     "src": "resources/js/views/admin/RegionalCenters.vue",
     "isDynamicEntry": true,
@@ -237,7 +237,7 @@
     ]
   },
   "resources/js/views/admin/Results.vue": {
-    "file": "assets/Results-Czk2GxOD.js",
+    "file": "assets/Results-DCNqdSRN.js",
     "name": "Results",
     "src": "resources/js/views/admin/Results.vue",
     "isDynamicEntry": true,
@@ -246,7 +246,7 @@
     ]
   },
   "resources/js/views/admin/Settings.vue": {
-    "file": "assets/Settings-DynKGla_.js",
+    "file": "assets/Settings-Dll7JuM6.js",
     "name": "Settings",
     "src": "resources/js/views/admin/Settings.vue",
     "isDynamicEntry": true,

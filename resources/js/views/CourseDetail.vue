@@ -43,7 +43,7 @@
 </template>
 
 <script setup>
-import { computed, onMounted, ref } from 'vue';
+import { computed, onMounted, ref, watch } from 'vue';
 import { useRoute } from 'vue-router';
 import api from '../api';
 import CourseBanner from '../components/CourseBanner.vue';
@@ -54,13 +54,18 @@ const s = computed(() => store.settings);
 const course = ref(null);
 const loading = ref(true);
 
-onMounted(async () => {
+async function loadCourse(slug) {
+    loading.value = true;
+    course.value = null;
     try {
-        const { data } = await api.get(`/courses/${route.params.slug}`);
+        const { data } = await api.get(`/courses/${slug}`);
         course.value = data.data;
     } catch (e) { /* not found state */ }
     loading.value = false;
-});
+}
+
+onMounted(() => loadCourse(route.params.slug));
+watch(() => route.params.slug, (slug) => { if (slug) loadCourse(slug); });
 </script>
 
 <style scoped>
